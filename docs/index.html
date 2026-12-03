@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NYCU CS | 備取追蹤</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"
+    ></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <p class="eyebrow">NYCU CS · ADMISSIONS DATA</p>
+        <h1>陽明交大資工備取追蹤</h1>
+        <p>碩士班甄試入學 · 資訊聯招與數據所 · 非官方統計</p>
+        <p>
+          <a
+            href="https://www.cs.nycu.edu.tw/announcements/candidate"
+            target="_blank"
+            rel="noopener"
+            >官方公告 ↗</a
+          >
+        </p>
+      </div>
+    </header>
+    <main class="wrap">
+      <p id="status" role="status">讀取資料中…</p>
+      <section class="panel">
+        <div class="toolbar">
+          <div>
+            <label for="year">學年度</label
+            ><select id="year"></select>
+          </div>
+        </div>
+        <div class="progress-header">
+            <h2>目前備取進度</h2>
+            <span id="current-stage"></span>
+        </div>
+        <div id="cards" class="cards"></div>
+      </section>
+      <section class="panel">
+        <div class="section-title-row">
+            <h2>歷年備取趨勢</h2>
+            <span class="chart-hint">點擊圖例可顯示或隱藏指定年度</span>
+        </div>
+        <div id="group-tabs" class="group-tabs"></div>
+        <input type="hidden" id="group" value="net">
+        <p id="chartmsg" class="muted"></p>
+        <div class="chart">
+            <canvas id="chart"></canvas>
+        </div>
+    </section>
+      <section class="panel">
+        <div class="section-title-row">
+            <h2>個人順位查詢</h2>
+            <span id="personal-group-badge" class="group-badge"></span>
+        </div>
+        <div class="toolbar">
+          <div>
+            <label for="rank">備取名次</label
+            ><input id="rank" type="number" min="1" step="1" placeholder="請輸入備取名次" />
+          </div>
+        </div>
+        <p id="personal" aria-live="polite"></p>
+        <div class="scroll"><table id="compare"></table></div>
+      </section>
+      
+    </main>
+    <footer class="wrap">本站為非官方整理，請以校方公告及報到規定為準。</footer>
+  </body>
+</html>
