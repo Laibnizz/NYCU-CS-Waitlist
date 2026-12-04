@@ -1,0 +1,16 @@
+name: Test Schedule
+
+on:
+  schedule:
+    - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test schedule
+        run: |
+          echo "Event: ${{ github.event_name }}"
+          TZ=Asia/Taipei date
