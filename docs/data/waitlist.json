@@ -6682,6 +6682,78 @@
           },
           "unclear_notes": 0,
           "status": "ok"
+        },
+        {
+          "url": "https://www.cs.nycu.edu.tw/announcements/detail/14513",
+          "stage": 6,
+          "date": "2026-12-04",
+          "hash": "a0957184f42f3ce0d02dea77261a8517312c6f2fd9a5749c2368a17c79dc8c6c",
+          "groups": {
+            "cs": {
+              "count": 3,
+              "ranks": [
+                20,
+                21,
+                22
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "net": {
+              "count": 5,
+              "ranks": [
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "media": {
+              "count": 3,
+              "ranks": [
+                20,
+                21,
+                22
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "data": {
+              "count": 4,
+              "ranks": [
+                94,
+                95,
+                96,
+                97
+              ],
+              "withdrawn": [],
+              "early": [
+                94,
+                96
+              ],
+              "withdrawn_count": 0,
+              "early_count": 2,
+              "unknown": 0,
+              "has_ranking": true
+            }
+          },
+          "unclear_notes": 0,
+          "status": "ok"
         }
       ],
       "missing_stages": [],
@@ -6695,5 +6767,5 @@
     "data": "數據所"
   },
   "warnings": [],
-  "updated_at": "2026-12-03T20:40:47+08:00"
+  "updated_at": "2026-12-04T17:08:22+08:00"
 }
