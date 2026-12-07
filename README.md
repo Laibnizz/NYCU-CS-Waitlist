@@ -1,4 +1,4 @@
-# NYCU CS Waitlist Tracker
+# [NYCU CS Waitlist Tracker](https://laibnizz.github.io/NYCU-CS-Waitlist/)
 
 陽明交通大學資訊工程學系碩士班甄試備取追蹤網站。
 
@@ -62,22 +62,38 @@
 
 網站僅顯示整理後的備取順位及統計結果，不公開完整考生編號。
 
+### 資料檔案
+
+| 檔案 | 用途 |
+|---|---|
+| `docs/data/waitlist.json` | 網站顯示及個人順位查詢 |
+| `docs/data/waitlist.csv` | 歷年資料統計與分析 |
+
+兩份檔案皆由爬蟲產生並同步更新。
+
 ## 4. 自動更新
 
-本網站使用 GitHub Actions 定期掃描最新學年度的備取公告，並透過 GitHub Pages 自動部署。
+本網站使用 [cron-job.org](https://cron-job.org/) 定時觸發 GitHub Actions，掃描最新學年度的備取公告，更新統計資料，並透過 GitHub Pages 自動部署。
 
 所有時間均為台灣時間（UTC+8）。
 
-| 更新方式 | 更新時間 |
+| 更新方式 | 預定更新時間 |
 |---|---|
 | 星期三 | 09:30–10:30，每 10 分鐘 |
 | 星期五 | 14:30–15:30，每 10 分鐘 |
 | 歷史公告完整掃描 | 本機手動執行 |
 | 手動更新 | GitHub Actions 手動觸發 |
 
-歷史公告由本機完整蒐集後儲存至 `docs/data/waitlist.json`。自動更新僅處理最新學年度，既有歷史資料將持續保留。
+歷史公告由本機完整蒐集後儲存至 `docs/data/`，自動更新僅處理最新學年度，既有歷史資料將持續保留。
 
-實際更新時間可能因 GitHub Actions 排程或校方網站狀態而延遲。
+### 更新流程
+
+1. cron-job.org 定時呼叫 GitHub API。
+2. GitHub Actions 執行爬蟲。
+3. 更新並提交 `waitlist.json` 與 `waitlist.csv`。
+4. GitHub Pages 自動部署最新資料。
+
+實際更新時間可能受到排程服務、GitHub Actions 及校方網站狀態影響。
 
 網頁上方會顯示最後掃描時間。
 
@@ -175,9 +191,30 @@ rankings/117.pdf
 
 | 檔案 | 功能 |
 |---|---|
-| `docs/index.html` | 網頁結構 |
-| `docs/style.css` | 網頁外觀及響應式設計 |
-| `docs/script.js` | 資料顯示、圖表及查詢功能 |
-| `scraper/update.py` | 公告爬取及資料解析 |
-| `sources.json` | 歷年榜單來源 |
-| `update.yml` | 自動更新及部署排程 |
+| docs/index.html | 網頁結構 |
+| docs/style.css | 網頁外觀及響應式設計 |
+| docs/script.js | 資料顯示、圖表及查詢功能 |
+| docs/data/waitlist.json | 網站資料來源 |
+| docs/data/waitlist.csv | 統計分析資料 |
+| scraper/update.py | 公告爬取及資料解析 |
+| sources.json | 歷年榜單來源 |
+| .github/workflows/update.yml | 自動爬取、資料提交及網站部署 |
+| requirements.txt | Python 套件相依性 |
+| .gitignore | Git 檔案排除設定 |
+
+### 排程維護
+
+本專案使用 cron-job.org 作為外部排程服務，透過 GitHub REST API 的 `workflow_dispatch` 事件觸發自動更新。
+
+排程時區為 `Asia/Taipei`。
+
+| 排程 | Cron expression |
+|---|---|
+| 星期三上午 9 點 | `30,40,50 9 * * 3` |
+| 星期三上午 10 點 | `0,10,20,30 10 * * 3` |
+| 星期五下午 2 點 | `30,40,50 14 * * 5` |
+| 星期五下午 3 點 | `0,10,20,30 15 * * 5` |
+
+若需調整更新頻率，直接修改 cron-job.org 的排程設定即可，不需要修改爬蟲程式。
+
+外部排程使用限定本 Repository 的 Fine-grained Personal Access Token，並授予 Actions 讀寫權限。Token 到期後須重新設定。
