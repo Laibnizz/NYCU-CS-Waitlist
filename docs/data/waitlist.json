@@ -6822,6 +6822,74 @@
           },
           "unclear_notes": 0,
           "status": "ok"
+        },
+        {
+          "url": "https://www.cs.nycu.edu.tw/announcements/detail/14525",
+          "stage": 8,
+          "date": "2026-12-11",
+          "hash": "c779c8f28fe7a95b07dc6308f66e1dab948baf0c4b67f0279528345fff935e3b",
+          "groups": {
+            "cs": {
+              "count": 4,
+              "ranks": [
+                29,
+                30,
+                31,
+                32
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "net": {
+              "count": 6,
+              "ranks": [
+                27,
+                28,
+                29,
+                30,
+                31,
+                32
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "media": {
+              "count": 1,
+              "ranks": [
+                29
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "data": {
+              "count": 3,
+              "ranks": [
+                100,
+                101,
+                102
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            }
+          },
+          "unclear_notes": 0,
+          "status": "ok"
         }
       ],
       "missing_stages": [],
@@ -6835,5 +6903,5 @@
     "data": "數據所"
   },
   "warnings": [],
-  "updated_at": "2026-12-11T15:10:43+08:00"
+  "updated_at": "2026-12-11T15:20:44+08:00"
 }
