@@ -6890,6 +6890,80 @@
           },
           "unclear_notes": 0,
           "status": "ok"
+        },
+        {
+          "url": "https://www.cs.nycu.edu.tw/announcements/detail/14537",
+          "stage": 9,
+          "date": "2026-12-16",
+          "hash": "01c08ffe829fc6b2fb459dc6f774cf364feeb03df9f48a6d888fa391bd143117",
+          "groups": {
+            "cs": {
+              "count": 3,
+              "ranks": [
+                33,
+                34,
+                35
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "net": {
+              "count": 6,
+              "ranks": [
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+              ],
+              "withdrawn": [],
+              "early": [
+                34
+              ],
+              "withdrawn_count": 0,
+              "early_count": 1,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "media": {
+              "count": 2,
+              "ranks": [
+                30,
+                31
+              ],
+              "withdrawn": [],
+              "early": [
+                30,
+                31
+              ],
+              "withdrawn_count": 0,
+              "early_count": 2,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "data": {
+              "count": 4,
+              "ranks": [
+                103,
+                104,
+                105,
+                106
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            }
+          },
+          "unclear_notes": 0,
+          "status": "ok"
         }
       ],
       "missing_stages": [],
@@ -6903,5 +6977,5 @@
     "data": "數據所"
   },
   "warnings": [],
-  "updated_at": "2026-12-16T09:50:44+08:00"
+  "updated_at": "2026-12-16T10:01:12+08:00"
 }

@@ -403,3 +403,7 @@
 116,8,2026-12-11,net,6,"[27, 28, 29, 30, 31, 32]",[],[],0,ok,https://www.cs.nycu.edu.tw/announcements/detail/14525
 116,8,2026-12-11,media,1,[29],[],[],0,ok,https://www.cs.nycu.edu.tw/announcements/detail/14525
 116,8,2026-12-11,data,3,"[100, 101, 102]",[],[],0,ok,https://www.cs.nycu.edu.tw/announcements/detail/14525
+116,9,2026-12-16,cs,3,"[33, 34, 35]",[],[],0,ok,https://www.cs.nycu.edu.tw/announcements/detail/14537
+116,9,2026-12-16,net,6,"[33, 34, 35, 36, 37, 38]",[],[34],0,ok,https://www.cs.nycu.edu.tw/announcements/detail/14537
+116,9,2026-12-16,media,2,"[30, 31]",[],"[30, 31]",0,ok,https://www.cs.nycu.edu.tw/announcements/detail/14537
+116,9,2026-12-16,data,4,"[103, 104, 105, 106]",[],[],0,ok,https://www.cs.nycu.edu.tw/announcements/detail/14537
