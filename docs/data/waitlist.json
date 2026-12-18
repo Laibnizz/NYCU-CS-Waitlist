@@ -6964,6 +6964,71 @@
           },
           "unclear_notes": 0,
           "status": "ok"
+        },
+        {
+          "url": "https://www.cs.nycu.edu.tw/announcements/detail/14539",
+          "stage": 10,
+          "date": "2026-12-18",
+          "hash": "cc5d8f2f3c8af4108dab1b35b35a1021ecbb3c3ad723f9a3b253a59b3d44dec2",
+          "groups": {
+            "cs": {
+              "count": 1,
+              "ranks": [
+                36
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "net": {
+              "count": 5,
+              "ranks": [
+                39,
+                40,
+                41,
+                42,
+                43
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "media": {
+              "count": 1,
+              "ranks": [
+                32
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "data": {
+              "count": 4,
+              "ranks": [
+                107,
+                108,
+                109,
+                110
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            }
+          },
+          "unclear_notes": 0,
+          "status": "ok"
         }
       ],
       "missing_stages": [],
@@ -6977,5 +7042,5 @@
     "data": "數據所"
   },
   "warnings": [],
-  "updated_at": "2026-12-18T15:01:05+08:00"
+  "updated_at": "2026-12-18T15:11:17+08:00"
 }
