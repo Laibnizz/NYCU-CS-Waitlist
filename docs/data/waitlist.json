@@ -7184,6 +7184,68 @@
           },
           "unclear_notes": 0,
           "status": "ok"
+        },
+        {
+          "url": "https://www.cs.nycu.edu.tw/announcements/detail/14607",
+          "stage": 13,
+          "date": "2026-12-31",
+          "hash": "dceaa9ddb9eadb4fe158c947bac863da91fc31843e8c268161c523db854ef943",
+          "groups": {
+            "cs": {
+              "count": 0,
+              "ranks": [],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "net": {
+              "count": 2,
+              "ranks": [
+                60,
+                61
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "media": {
+              "count": 3,
+              "ranks": [
+                39,
+                41,
+                42
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            },
+            "data": {
+              "count": 4,
+              "ranks": [
+                123,
+                124,
+                125,
+                126
+              ],
+              "withdrawn": [],
+              "early": [],
+              "withdrawn_count": 0,
+              "early_count": 0,
+              "unknown": 0,
+              "has_ranking": true
+            }
+          },
+          "unclear_notes": 0,
+          "status": "ok"
         }
       ],
       "missing_stages": [],
@@ -7197,5 +7259,5 @@
     "data": "數據所"
   },
   "warnings": [],
-  "updated_at": "2026-12-30T10:31:02+08:00"
+  "updated_at": "2027-01-01T14:31:17+08:00"
 }
